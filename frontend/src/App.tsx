@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
+import type { ReactNode } from 'react'
 
 type Frame = { pedestrian_status: 'DETECTED' | 'NOT_DETECTED'; warning_light_status: 'ON' | 'OFF'; fsm_state: string; distance_cm?: number | null; sensor_a_cm?: number | null; sensor_b_cm?: number | null; hold_remaining_ms?: number | null; red_light?: boolean | null; yellow_light?: boolean | null; green_light?: boolean | null; buzzer?: boolean | null }
 type Status = { controller_status: 'CONNECTED' | 'DISCONNECTED'; mode: 'live' | 'simulation'; port?: string | null; baud_rate: number; frame?: Frame | null; last_packet_utc?: string | null; packet_count: number; valid_count: number; invalid_count: number; reconnect_attempts: number; storage_status: string; physical_safety_note: string }
@@ -10,7 +11,7 @@ const fmtTime = (value?: string | null) => value ? new Date(value).toLocaleTimeS
 const eventLabel: Record<string, string> = { PEDESTRIAN_CHANGE: 'Pedestrian change', WARNING_CHANGE: 'Beacon change', CONN_ALERT: 'Serial link', INVALID_FRAME: 'Invalid frame', SYSTEM_INFO: 'System' }
 
 function Icon({ name }: { name: string }) { return <span className="glyph" aria-hidden="true">{name}</span> }
-function SectionTitle({ icon, title, trailing }: { icon: string; title: string; trailing?: React.ReactNode }) { return <div className="section-title"><span className="section-icon"><Icon name={icon} /></span><h2>{title}</h2>{trailing && <div className="section-trailing">{trailing}</div>}</div> }
+function SectionTitle({ icon, title, trailing }: { icon: string; title: string; trailing?: ReactNode }) { return <div className="section-title"><span className="section-icon"><Icon name={icon} /></span><h2>{title}</h2>{trailing && <div className="section-trailing">{trailing}</div>}</div> }
 function Trend({ samples }: { samples: number[] }) {
   const values = samples.length ? samples : [0]
   const points = values.map((value, index) => `${(index / Math.max(values.length - 1, 1)) * 100},${Math.max(5, 90 - Math.min(value, 100) * .72)}`).join(' ')
