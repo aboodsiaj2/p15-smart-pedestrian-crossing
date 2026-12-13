@@ -1,0 +1,10 @@
+{"pedestrian_status":"NOT_DETECTED","warning_light_status":"OFF","fsm_state":"IDLE","sensor_a_cm":96,"sensor_b_cm":112,"distance_cm":96,"hold_remaining_ms":0,"uptime_ms":1000,"red_light":false,"yellow_light":false,"green_light":true,"buzzer":false}
+{"pedestrian_status":"DETECTED","warning_light_status":"OFF","fsm_state":"DETECTED","sensor_a_cm":18,"sensor_b_cm":42,"distance_cm":18,"uptime_ms":2100}
+{"pedestrian_status":"DETECTED","warning_light_status":"ON","fsm_state":"ACTIVE_WARNING","sensor_a_cm":18,"sensor_b_cm":42,"distance_cm":18,"hold_remaining_ms":2800,"uptime_ms":3200,"red_light":true,"yellow_light":false,"green_light":false,"buzzer":true}
+{"pedestrian_status":"NOT_DETECTED","warning_light_status":"ON","fsm_state":"CLEARING","sensor_a_cm":84,"sensor_b_cm":42,"distance_cm":42,"hold_remaining_ms":900,"uptime_ms":4400,"red_light":true,"green_light":false,"buzzer":true}
+__DISCONNECT__
+__RECONNECT__
+{"pedestrian_status":"NOT_DETECTED","warning_light_status":"OFF","fsm_state":"IDLE","sensor_a_cm":92,"sensor_b_cm":88,"distance_cm":88,"hold_remaining_ms":0,"uptime_ms":6100,"red_light":false,"green_light":true,"buzzer":false}
+{"pedestrian_status":"DETECTED","warning_light_status":"ON","fsm_state":"ACTIVE_WARNING","sensor_a_cm":14,"sensor_b_cm":76,"distance_cm":14,"hold_remaining_ms":3000,"uptime_ms":7300,"buzzer":true}
+{"pedestrian_status":"DETECTED","warning_light_status":"ON","fsm_state":"ACTIVE_WARNING","distance_cm":nan,"uptime_ms":8400}
+{"pedestrian_status":"NOT_DETECTED","warning_light_status":"OFF","fsm_state":"IDLE","sensor_a_cm":108,"sensor_b_cm":94,"distance_cm":94,"hold_remaining_ms":0,"uptime_ms":9600,"buzzer":false}
